@@ -1,16 +1,16 @@
-## Hi there 👋
-
-<!--
-**Alialx/Alialx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<pre>
+<a href="https://YOUR-SITE">┌────────────────────────────────────────────────────────────┐</a>
+<a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">░░ Alia's Repo Manager </a><a href="https://YOUR-SITE">░░░░░░░░░░░░░░░░░░░░░░░░</a><a href="https://YOUR-SITE"> [_] [ ] [x] </a><a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">░</a>
+<a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">░░</a><a href="https://YOUR-SITE/projects">Projects</a><a href="https://YOUR-SITE"> ░|░ </a><a href="https://YOUR-SITE/writings">Writings</a><a href="https://YOUR-SITE"> ░|░ </a><a href="https://YOUR-SITE/cv">CV</a><a href="https://YOUR-SITE"> ░|░ </a><a href="https://YOUR-SITE/contact">Contact</a><a href="https://YOUR-SITE"> </a><a href="https://YOUR-SITE">░░░░░░░░░░░░░░░░░</a><a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">░</a>
+<a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">                                                            </a><a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">░</a>
+<a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">  ┌──────────────────────────────────────────────────────┐  </a><a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">░</a>
+<a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">  │</a><a href="https://YOUR-SITE">▒ </a><a href="https://YOUR-SITE/projects">Repo ░░░░░░░░░░░░░░░░░░░░░░░░░░░</a><a href="https://YOUR-SITE">░ </a><a href="https://YOUR-SITE/projects">Status</a><a href="https://YOUR-SITE"> </a><a href="https://YOUR-SITE">░░░░░░░░░░░</a><a href="https://YOUR-SITE">│  </a><a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">░</a>
+<a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">  │</a><a href="https://YOUR-SITE">                                                      </a><a href="https://YOUR-SITE">│  </a><a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">░</a>
+<a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">  │</a><a href="https://YOUR-SITE">  [ ] </a><a href="https://tryradar.world">Radar                       </a><a href="https://YOUR-SITE">  </a><a href="https://YOUR-SITE/radar">Running</a><a href="https://YOUR-SITE">           </a><a href="https://YOUR-SITE">│  </a><a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">░</a>
+<a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">  │</a><a href="https://YOUR-SITE">  [ ] </a><a href="https://YOUR-SITE/ladago">LadaGo                      </a><a href="https://YOUR-SITE">  </a><a href="https://YOUR-SITE/ladago">Running</a><a href="https://YOUR-SITE">           </a><a href="https://YOUR-SITE">│  </a><a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">░</a>
+<a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">  │</a><a href="https://YOUR-SITE">  [ ] </a><a href="https://YOUR-SITE/dashy">Dashy                       </a><a href="https://YOUR-SITE">  </a><a href="https://YOUR-SITE/dashy">Running</a><a href="https://YOUR-SITE">           </a><a href="https://YOUR-SITE">│  </a><a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">░</a>
+<a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">  │</a><a href="https://YOUR-SITE">  [ ] </a><a href="https://YOUR-SITE/ryze">Ryze                        </a><a href="https://YOUR-SITE">  </a><a href="https://YOUR-SITE/ryze">Running</a><a href="https://YOUR-SITE">           </a><a href="https://YOUR-SITE">│  </a><a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">░</a>
+<a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">  └──────────────────────────────────────────────────────┘  </a><a href="https://YOUR-SITE">│</a><a href="https://YOUR-SITE">░</a>
+<a href="https://YOUR-SITE">└░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░┘</a><a href="https://YOUR-SITE">░</a>
+<a href="https://tryradar.world">              radar</a> · <a href="https://YOUR-SITE/ladago">ladago</a> · <a href="https://YOUR-SITE/dashy">dashy</a> · <a href="https://YOUR-SITE">more soon               </a> </pre>
+</pre>
